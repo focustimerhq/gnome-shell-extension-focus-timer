@@ -1,6 +1,6 @@
 # Focus Timer GNOME Shell Extension
 
-Focus Timer is an app based on the [Pomodoro Technique][pomodoro-technique] that helps you break work into intervals (typically 25 minutes), separated by short breaks. This builds focus and prevents burnout.
+[Focus Timer](website) is an app based on the [Pomodoro Technique][pomodoro-technique] that helps you break work into intervals (typically 25 minutes), separated by short breaks. This builds focus and prevents burnout.
 
 **Desktop Integration Features:**
 
@@ -107,5 +107,6 @@ This software is licensed under the [GPL 3](/COPYING).
 *This project is not affiliated with, authorized by, sponsored by, or otherwise approved by GNOME Foundation and/or the Pomodoro Technique®. The GNOME logo and GNOME name are registered trademarks or trademarks of GNOME Foundation in the United States or other countries. The Pomodoro Technique® and Pomodoro™ are registered trademarks of Francesco Cirillo.*
 
 [pomodoro-technique]: https://en.wikipedia.org/wiki/Pomodoro_Technique
+[website]: https://focustimerhq.github.io/
 [focus-timer]: https://github.com/focustimerhq/FocusTimer
 [extension]: https://extensions.gnome.org/extension/9769/focus-timer/
