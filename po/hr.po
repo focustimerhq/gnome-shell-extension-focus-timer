@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 19:06+0100\n"
-"PO-Revision-Date: 2026-12-03 23:51+0000\n"
+"PO-Revision-Date: 2026-12-05 11:51+0000\n"
 "Last-Translator: Milo Ivir <milotype@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/focus-timer/"
 "gnome-shell-extension-focus-timer/hr/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 #: src/indicator.js:359 src/screenShield.js:178
@@ -240,7 +240,7 @@ msgstr "Sakrij nevažne obavijesti tijekom korištenja timera"
 
 #: src/screenOverlay.js:1179
 msgid "It's time to take a break"
-msgstr "Vrijeme je da se odmoriš"
+msgstr "Vrijeme je za odmor"
 
 #: src/timer.js:44
 msgid "Stopped"
