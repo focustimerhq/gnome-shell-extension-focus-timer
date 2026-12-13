@@ -6,25 +6,26 @@
 # Johannes Hermann <linuxrider@web.de>, 2013.
 # Tim Sabsch <tim@sabsch.com>, 2018.
 # Philipp Kiemle <l10n@prly.mozmail.com>, 2025.
-#
+# Automatic translation add-on <noreply-addon-autotranslate@weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 19:06+0100\n"
-"PO-Revision-Date: 2025-04-16 13:24+0200\n"
-"Last-Translator: Philipp Kiemle <l10n@prly.mozmail.com>\n"
-"Language-Team: German\n"
-"Language: de_DE\n"
+"PO-Revision-Date: 2026-12-13 16:51+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-"
+"autotranslate@weblate.org>\n"
+"Language-Team: German <https://hosted.weblate.org/projects/focus-timer/gnome-"
+"shell-extension-focus-timer/de/>\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n!=1);\n"
-"X-Generator: Poedit 3.4.2\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 #: src/indicator.js:359 src/screenShield.js:178
-#, fuzzy
 msgid "Finished!"
 msgstr "Fertig!"
 
@@ -34,7 +35,6 @@ msgid "%d of %d"
 msgstr ""
 
 #: src/indicator.js:458 src/prefs.js:51
-#, fuzzy
 msgid "Screen Overlay"
 msgstr "Bildschirmüberlagerung"
 
@@ -67,7 +67,7 @@ msgstr ""
 
 #: src/indicator.js:1131 src/notifications.js:54
 msgid "Focus Timer"
-msgstr ""
+msgstr "Fokus-Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
@@ -96,9 +96,9 @@ msgstr[1] ""
 
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/notifications.js:132
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s remaining"
-msgstr "%s verbleibend"
+msgstr "Noch %s"
 
 #: src/notifications.js:258 src/timer.js:47
 msgid "Pomodoro"
@@ -125,12 +125,10 @@ msgid "Break is about to end"
 msgstr "Die Pause endet bald"
 
 #: src/notifications.js:282 src/notifications.js:294
-#, fuzzy
 msgid "Break is over!"
 msgstr "Pause ist vorbei!"
 
 #: src/notifications.js:284 src/notifications.js:292
-#, fuzzy
 msgid "Pomodoro is over!"
 msgstr "Pomodoro ist vorbei!"
 
@@ -139,27 +137,22 @@ msgid "Get ready…"
 msgstr "Machen Sie sich bereit …"
 
 #: src/notifications.js:318
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
-msgstr "Start eines Pomodoro bestätigen …"
+msgstr "Start eines Pomodoros bestätigen …"
 
 #: src/notifications.js:320
-#, fuzzy
 msgid "Confirm the start of a break…"
 msgstr "Start einer Pause bestätigen …"
 
 #: src/notifications.js:322
-#, fuzzy
 msgid "Confirm the start of a short break…"
 msgstr "Start einer kurzen Pause bestätigen …"
 
 #: src/notifications.js:324
-#, fuzzy
 msgid "Confirm the start of a long break…"
 msgstr "Start einer langen Pause bestätigen …"
 
 #: src/notifications.js:367
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 Minute"
 
@@ -168,7 +161,6 @@ msgid "Start Pomodoro"
 msgstr "Pomodoro starten"
 
 #: src/notifications.js:369
-#, fuzzy
 msgid "Take a Break"
 msgstr "Pause machen"
 
@@ -177,7 +169,6 @@ msgid "Skip Break"
 msgstr "Pause überspringen"
 
 #: src/notifications.js:427
-#, fuzzy
 msgid "Something went wrong"
 msgstr "Etwas ist schiefgelaufen"
 
@@ -203,15 +194,15 @@ msgstr ""
 
 #: src/prefs.js:25
 msgid "Icon"
-msgstr ""
+msgstr "Symbol"
 
 #: src/prefs.js:31
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: src/prefs.js:38
 msgid "Display As"
-msgstr ""
+msgstr "Anzeigen als"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
@@ -219,7 +210,7 @@ msgstr ""
 
 #: src/prefs.js:57
 msgid "Blur Effect"
-msgstr ""
+msgstr "Unschärfeeffekt"
 
 #: src/prefs.js:58
 msgid "Helps to acknowledge the break"
@@ -227,7 +218,7 @@ msgstr ""
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Geste zum Schließen"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
@@ -239,18 +230,17 @@ msgstr ""
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Nicht stören"
 
 #: src/prefs.js:87
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Nicht kritische Benachrichtigungen während der Timer-Nutzung ausblenden"
 
 #: src/screenOverlay.js:1179
 msgid "It's time to take a break"
 msgstr "Es ist Zeit, eine Pause einzulegen"
 
 #: src/timer.js:44
-#, fuzzy
 msgid "Stopped"
 msgstr "Gestoppt"
 
