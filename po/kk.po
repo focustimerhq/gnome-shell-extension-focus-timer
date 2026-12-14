@@ -3,35 +3,33 @@
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
-# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2017.
-#
+# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2017, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 19:06+0100\n"
-"PO-Revision-Date: 2023-03-25 14:18+0100\n"
+"PO-Revision-Date: 2026-12-13 16:51+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
-"Language-Team: Kazakh\n"
+"Language-Team: Kazakh <https://hosted.weblate.org/projects/focus-timer/gnome-"
+"shell-extension-focus-timer/kk/>\n"
 "Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/indicator.js:359 src/screenShield.js:178
-#, fuzzy
 msgid "Finished!"
 msgstr "Аяқталды!"
 
 #: src/indicator.js:361 src/screenShield.js:180
 #, javascript-format
 msgid "%d of %d"
-msgstr ""
+msgstr "%d / %d"
 
 #: src/indicator.js:458 src/prefs.js:51
-#, fuzzy
 msgid "Screen Overlay"
 msgstr "Экран қабаты"
 
@@ -50,47 +48,47 @@ msgstr "Шығу"
 #: src/indicator.js:669
 #, javascript-format
 msgid "%dh"
-msgstr ""
+msgstr "%d сағ"
 
 #: src/indicator.js:673
 #, javascript-format
 msgid "%dm"
-msgstr ""
+msgstr "%d мин"
 
 #: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
 #, javascript-format
 msgid "%ds"
-msgstr ""
+msgstr "%d с"
 
 #: src/indicator.js:1131 src/notifications.js:54
 msgid "Focus Timer"
-msgstr ""
+msgstr "Зейін таймері"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
-msgstr ""
+msgstr "«Зейін таймері» кеңейтімі"
 
 #: src/notifications.js:116
 #, javascript-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
+msgstr[0] "%d сағат"
 
 #: src/notifications.js:119
 #, javascript-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
+msgstr[0] "%d минут"
 
 #: src/notifications.js:122
 #, javascript-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
+msgstr[0] "%d секунд"
 
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/notifications.js:132
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s remaining"
 msgstr "%s қалды"
 
@@ -119,12 +117,10 @@ msgid "Break is about to end"
 msgstr "Үзіліс аяқталуға жақын"
 
 #: src/notifications.js:282 src/notifications.js:294
-#, fuzzy
 msgid "Break is over!"
 msgstr "Үзіліс аяқталды!"
 
 #: src/notifications.js:284 src/notifications.js:292
-#, fuzzy
 msgid "Pomodoro is over!"
 msgstr "Помодоро аяқталды!"
 
@@ -133,27 +129,22 @@ msgid "Get ready…"
 msgstr "Дайын болыңыз…"
 
 #: src/notifications.js:318
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
 msgstr "Помодороның басталуын растаңыз…"
 
 #: src/notifications.js:320
-#, fuzzy
 msgid "Confirm the start of a break…"
 msgstr "Үзілістің басталуын растаңыз…"
 
 #: src/notifications.js:322
-#, fuzzy
 msgid "Confirm the start of a short break…"
 msgstr "Қысқа үзілістің басталуын растаңыз…"
 
 #: src/notifications.js:324
-#, fuzzy
 msgid "Confirm the start of a long break…"
 msgstr "Ұзақ үзілістің басталуын растаңыз…"
 
 #: src/notifications.js:367
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 минут"
 
@@ -162,7 +153,6 @@ msgid "Start Pomodoro"
 msgstr "Помодороны бастау"
 
 #: src/notifications.js:369
-#, fuzzy
 msgid "Take a Break"
 msgstr "Үзіліс жасаңыз"
 
@@ -171,80 +161,80 @@ msgid "Skip Break"
 msgstr "Үзілісті аттап кету"
 
 #: src/notifications.js:427
-#, fuzzy
 msgid "Something went wrong"
-msgstr "Бірдеңе дұрыс болмады"
+msgstr "Бір қате орын алды"
 
 #: src/notifications.js:433
 msgid "Report issue"
-msgstr "Ақаулық жөнінде хабарлау"
+msgstr "Ақаулық туралы хабарлау"
 
 #: src/notifications.js:453
 msgid "Focus Timer Not Found"
-msgstr ""
+msgstr "«Зейін таймері» табылмады"
 
 #: src/notifications.js:454
 msgid "Install Focus Timer app to start using the extension."
-msgstr ""
+msgstr "Кеңейтімді пайдалану үшін «Зейін таймері» қолданбасын орнатыңыз."
 
 #: src/notifications.js:459
 msgid "Install from Flathub"
-msgstr ""
+msgstr "Flathub сайтынан орнату"
 
 #: src/prefs.js:12
 msgid "Indicator"
-msgstr ""
+msgstr "Индикатор"
 
 #: src/prefs.js:25
 msgid "Icon"
-msgstr ""
+msgstr "Таңбаша"
 
 #: src/prefs.js:31
 msgid "Text"
-msgstr ""
+msgstr "Мәтін"
 
 #: src/prefs.js:38
 msgid "Display As"
-msgstr ""
+msgstr "Көрсету түрі"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
-msgstr ""
+msgstr "Таймердің күй жолағында қалай көрсетілетінін таңдаңыз"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
-msgstr ""
+msgstr "Бұлыңғырлау эффектісі"
 
 #: src/prefs.js:58
 msgid "Helps to acknowledge the break"
-msgstr ""
+msgstr "Үзілістің басталғанын байқауға көмектеседі"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Жабу ишарасы"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
 msgstr ""
+"Экран қабатын жабу үшін тышқанды жылдам қозғаңыз немесе кез келген пернені "
+"басыңыз"
 
 #: src/prefs.js:80
 msgid "Distractions"
-msgstr ""
+msgstr "Алаңдататын жайттар"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Мазаламаңыз"
 
 #: src/prefs.js:87
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Таймерді пайдаланған кезде аса маңызды емес хабарламаларды жасыру"
 
 #: src/screenOverlay.js:1179
 msgid "It's time to take a break"
 msgstr "Үзіліс жасайтын уақыт келді"
 
 #: src/timer.js:44
-#, fuzzy
 msgid "Stopped"
 msgstr "Тоқтатылды"
 
