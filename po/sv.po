@@ -2,21 +2,23 @@
 # Copyright © 2017, 2025, 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the focus-timer package.
 # Anders Jonsson <anders.jonsson@norsjovallen.se>, 2017, 2025, 2026.
-#
+# Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 19:06+0100\n"
-"PO-Revision-Date: 2026-01-13 00:53+0100\n"
-"Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
-"Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
+"PO-Revision-Date: 2026-12-20 21:09+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/focus-timer/"
+"gnome-shell-extension-focus-timer/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/indicator.js:359 src/screenShield.js:178
 msgid "Finished!"
@@ -25,7 +27,7 @@ msgstr "Färdig!"
 #: src/indicator.js:361 src/screenShield.js:180
 #, javascript-format
 msgid "%d of %d"
-msgstr ""
+msgstr "%d av %d"
 
 #: src/indicator.js:458 src/prefs.js:51
 msgid "Screen Overlay"
@@ -64,7 +66,7 @@ msgstr "Focus Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
-msgstr ""
+msgstr "Focus Timer-tillägg"
 
 #: src/notifications.js:116
 #, javascript-format
@@ -167,67 +169,67 @@ msgstr "Något gick fel"
 
 #: src/notifications.js:433
 msgid "Report issue"
-msgstr ""
+msgstr "Rapportera problem"
 
 #: src/notifications.js:453
 msgid "Focus Timer Not Found"
-msgstr ""
+msgstr "Focus Timer hittades inte"
 
 #: src/notifications.js:454
 msgid "Install Focus Timer app to start using the extension."
-msgstr ""
+msgstr "Installera appen Focus Timer för att börja använda tillägget."
 
 #: src/notifications.js:459
 msgid "Install from Flathub"
-msgstr ""
+msgstr "Installera från Flathub"
 
 #: src/prefs.js:12
 msgid "Indicator"
-msgstr ""
+msgstr "Indikator"
 
 #: src/prefs.js:25
 msgid "Icon"
-msgstr ""
+msgstr "Ikon"
 
 #: src/prefs.js:31
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: src/prefs.js:38
 msgid "Display As"
-msgstr ""
+msgstr "Visa som"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
-msgstr ""
+msgstr "Välj hur timern visas i statusfältet"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
-msgstr ""
+msgstr "Oskärpeeffekt"
 
 #: src/prefs.js:58
 msgid "Helps to acknowledge the break"
-msgstr ""
+msgstr "Hjälper dig att uppmärksamma pausen"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Avfärdningsgest"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
-msgstr ""
+msgstr "Dra med musen eller tryck på valfri tangent för att avfärda"
 
 #: src/prefs.js:80
 msgid "Distractions"
-msgstr ""
+msgstr "Distraktioner"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Stör ej"
 
 #: src/prefs.js:87
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Dölj oviktiga aviseringar när timern används"
 
 #: src/screenOverlay.js:1179
 msgid "It's time to take a break"
