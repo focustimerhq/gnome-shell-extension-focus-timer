@@ -129,7 +129,7 @@ msgstr "Pertrauka baigėsi!"
 
 #: src/notifications.js:284 src/notifications.js:292
 msgid "Pomodoro is over!"
-msgstr "Pomodoro sesija baigėsi!"
+msgstr "Pomodoro baigėsi!"
 
 #: src/notifications.js:313
 msgid "Get ready…"

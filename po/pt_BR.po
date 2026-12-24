@@ -1,20 +1,19 @@
 # Brazilian Portuguese translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2012 focus-timer contributors
+# Copyright (c) 2012 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Alê Borba <ale.alvesborba@gmail.com>, 2013.
 # Matheus Cansian <dev@drpexe.com>, 2014.
 # Ronaldo Costa <ronaldocosta@oceanica.ufrj.br>, 2022.
-# Automatic translation add-on <noreply-addon-autotranslate@weblate.org>, 2026.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-12-13 16:51+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-"
-"autotranslate@weblate.org>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "focus-timer/gnome-shell-extension-focus-timer/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -31,11 +30,11 @@ msgstr "Finalizado!"
 #: src/indicator.js:361 src/screenShield.js:180
 #, javascript-format
 msgid "%d of %d"
-msgstr ""
+msgstr "%d de %d"
 
 #: src/indicator.js:458 src/prefs.js:51
 msgid "Screen Overlay"
-msgstr "Sobreposição de Tela"
+msgstr "Sobreposição de tela"
 
 #: src/indicator.js:460
 msgid "Preferences"
@@ -52,12 +51,12 @@ msgstr "Sair"
 #: src/indicator.js:669
 #, javascript-format
 msgid "%dh"
-msgstr ""
+msgstr "%dh"
 
 #: src/indicator.js:673
 #, javascript-format
 msgid "%dm"
-msgstr ""
+msgstr "%dm"
 
 #: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
 #, javascript-format
@@ -76,22 +75,22 @@ msgstr ""
 #, javascript-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d hora"
+msgstr[1] "%d horas"
 
 #: src/notifications.js:119
 #, javascript-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d minuto"
+msgstr[1] "%d minutos"
 
 #: src/notifications.js:122
 #, javascript-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d segundo"
+msgstr[1] "%d segundos"
 
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/notifications.js:132
@@ -117,7 +116,7 @@ msgstr "Faça uma pausa longa"
 
 #: src/notifications.js:272
 msgid "Pomodoro is about to end"
-msgstr "O Pomodoro está prestes a acabar"
+msgstr "O pomodoro está prestes a acabar"
 
 #: src/notifications.js:274
 msgid "Break is about to end"
@@ -137,7 +136,7 @@ msgstr "Prepare-se…"
 
 #: src/notifications.js:318
 msgid "Confirm the start of a Pomodoro…"
-msgstr "Confirme o início de um Pomodoro…"
+msgstr "Confirme o início de um pomodoro…"
 
 #: src/notifications.js:320
 msgid "Confirm the start of a break…"
@@ -157,7 +156,7 @@ msgstr "+1 minuto"
 
 #: src/notifications.js:368
 msgid "Start Pomodoro"
-msgstr "Iniciar Pomodoro"
+msgstr "Iniciar pomodoro"
 
 #: src/notifications.js:369
 msgid "Take a Break"
@@ -189,7 +188,7 @@ msgstr ""
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ícone da bandeja"
 
 #: src/prefs.js:25
 msgid "Icon"
@@ -246,11 +245,11 @@ msgstr "Parado"
 
 #: src/timer.js:50
 msgid "Short Break"
-msgstr "Pausa Curta"
+msgstr "Pausa curta"
 
 #: src/timer.js:53
 msgid "Long Break"
-msgstr "Pausa Longa"
+msgstr "Pausa longa"
 
 #: src/timer.js:56
 msgid "Break"

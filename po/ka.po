@@ -29,7 +29,7 @@ msgstr "დასრულდა!"
 #: src/indicator.js:361 src/screenShield.js:180
 #, javascript-format
 msgid "%d of %d"
-msgstr ""
+msgstr "%d %d-დან"
 
 #: src/indicator.js:458 src/prefs.js:51
 msgid "Screen Overlay"
@@ -184,7 +184,7 @@ msgstr ""
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "ხატულა სისტემურ საათთან"
 
 #: src/prefs.js:25
 msgid "Icon"

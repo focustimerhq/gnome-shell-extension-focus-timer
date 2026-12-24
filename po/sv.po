@@ -1,5 +1,5 @@
 # Swedish translation for gnome-shell-extension-focus-timer
-# Copyright © 2017, 2025, 2026 Free Software Foundation, Inc.
+# Copyright (c) 2017 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 # Anders Jonsson <anders.jonsson@norsjovallen.se>, 2017, 2025, 2026.
 # Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>, 2026.
@@ -105,11 +105,11 @@ msgstr "Ta en rast"
 
 #: src/notifications.js:262
 msgid "Take a short break"
-msgstr "Ta en kort paus"
+msgstr "Ta en kort rast"
 
 #: src/notifications.js:264
 msgid "Take a long break"
-msgstr "Ta en lång paus"
+msgstr "Ta en lång rast"
 
 #: src/notifications.js:272
 msgid "Pomodoro is about to end"
@@ -185,7 +185,7 @@ msgstr "Installera från Flathub"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ikon i systemfältet"
 
 #: src/prefs.js:25
 msgid "Icon"

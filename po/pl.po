@@ -1,13 +1,13 @@
 # Polish translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2012 - 2025 focus-timer contributors
+# Copyright (c) 2012 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
-# Kamil Prusko <kamilprusko@gmail.com>, 2012 -2026.
+# Kamil Prusko <kamilprusko@gmail.com>, 2012 - 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-11-27 19:08+0100\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: src/indicator.js:359 src/screenShield.js:178
 msgid "Finished!"
@@ -32,7 +32,7 @@ msgstr "%d z %d"
 
 #: src/indicator.js:458 src/prefs.js:51
 msgid "Screen Overlay"
-msgstr "Nakładka Ekranowa"
+msgstr "Nakładka ekranowa"
 
 #: src/indicator.js:460
 msgid "Preferences"
@@ -63,7 +63,7 @@ msgstr "%ds"
 
 #: src/indicator.js:1131 src/notifications.js:54
 msgid "Focus Timer"
-msgstr "Minutnik Koncentracji"
+msgstr "Minutnik koncentracji"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
@@ -117,19 +117,19 @@ msgstr "Zrób długą przerwę"
 
 #: src/notifications.js:272
 msgid "Pomodoro is about to end"
-msgstr "Pomodoro za chwilę się skończy"
+msgstr "Pomodoro wkrótce się skończy"
 
 #: src/notifications.js:274
 msgid "Break is about to end"
-msgstr "Przerwa za chwilę się skończy"
+msgstr "Przerwa wkrótce się skończy"
 
 #: src/notifications.js:282 src/notifications.js:294
 msgid "Break is over!"
-msgstr "Przerwa się skończyła!"
+msgstr "Koniec przerwy!"
 
 #: src/notifications.js:284 src/notifications.js:292
 msgid "Pomodoro is over!"
-msgstr "Pomodoro się skończyło!"
+msgstr "Koniec pomodoro!"
 
 #: src/notifications.js:313
 msgid "Get ready…"
@@ -161,11 +161,11 @@ msgstr "Rozpocznij pomodoro"
 
 #: src/notifications.js:369
 msgid "Take a Break"
-msgstr "Zrób Przerwę"
+msgstr "Zrób przerwę"
 
 #: src/notifications.js:370
 msgid "Skip Break"
-msgstr "Pomiń Przerwę"
+msgstr "Pomiń przerwę"
 
 #: src/notifications.js:427
 msgid "Something went wrong"
@@ -191,7 +191,7 @@ msgstr "Zainstaluj z Flathuba"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ikona w zasobniku"
 
 #: src/prefs.js:25
 msgid "Icon"
@@ -203,7 +203,7 @@ msgstr "Tekst"
 
 #: src/prefs.js:38
 msgid "Display As"
-msgstr "Wyświetl Jako"
+msgstr "Wyświetlaj jako"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
@@ -211,7 +211,7 @@ msgstr "Wybierz, jak minutnik ma wyglądać na pasku stanu"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
-msgstr "Efekt Rozmycia"
+msgstr "Efekt rozmycia"
 
 #: src/prefs.js:58
 msgid "Helps to acknowledge the break"
@@ -219,7 +219,7 @@ msgstr "Pomaga zauważyć przerwę"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
-msgstr "Gest Odrzucenia"
+msgstr "Gest zamykania"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
@@ -231,15 +231,15 @@ msgstr "Rozproszenia"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"
-msgstr "Nie Przeszkadzać"
+msgstr "Nie przeszkadzać"
 
 #: src/prefs.js:87
 msgid "Hide non-critical notifications while using the timer"
-msgstr "Ukryj niekrytyczne powiadomienia podczas korzystania z minutnika"
+msgstr "Ukrywaj niekrytyczne powiadomienia podczas używania minutnika"
 
 #: src/screenOverlay.js:1179
 msgid "It's time to take a break"
-msgstr "Czas na zrobienie przerwy"
+msgstr "Czas na przerwę"
 
 #: src/timer.js:44
 msgid "Stopped"
@@ -247,11 +247,11 @@ msgstr "Zatrzymany"
 
 #: src/timer.js:50
 msgid "Short Break"
-msgstr "Krótka Przerwa"
+msgstr "Krótka przerwa"
 
 #: src/timer.js:53
 msgid "Long Break"
-msgstr "Długa Przerwa"
+msgstr "Długa przerwa"
 
 #: src/timer.js:56
 msgid "Break"

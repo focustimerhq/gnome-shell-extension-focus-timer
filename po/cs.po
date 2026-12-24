@@ -1,18 +1,18 @@
 # Czech translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2012 focus-timer contributors
+# Copyright (c) 2012 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Jakub Veverka, 2012.
 # Petr Hložek <petr@petrhlozek.cz>, 2023.
-#
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2023-03-24 15:38+0100\n"
-"Last-Translator: Petr Hložek <petr@petrhlozek.cz>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Czech\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
@@ -22,14 +22,13 @@ msgstr ""
 "X-Generator: Poedit 3.1.1\n"
 
 #: src/indicator.js:359 src/screenShield.js:178
-#, fuzzy
 msgid "Finished!"
-msgstr "Hotovo!"
+msgstr "Doběhlo!"
 
 #: src/indicator.js:361 src/screenShield.js:180
 #, javascript-format
 msgid "%d of %d"
-msgstr ""
+msgstr "%d / %d"
 
 #: src/indicator.js:458 src/prefs.js:51
 msgid "Screen Overlay"
@@ -50,12 +49,12 @@ msgstr "Ukončit"
 #: src/indicator.js:669
 #, javascript-format
 msgid "%dh"
-msgstr ""
+msgstr "%dh"
 
 #: src/indicator.js:673
 #, javascript-format
 msgid "%dm"
-msgstr ""
+msgstr "%dm"
 
 #: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
 #, javascript-format
@@ -64,7 +63,7 @@ msgstr ""
 
 #: src/indicator.js:1131 src/notifications.js:54
 msgid "Focus Timer"
-msgstr ""
+msgstr "Focus Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
@@ -74,29 +73,29 @@ msgstr ""
 #, javascript-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d hodina"
+msgstr[1] "%d hodiny"
+msgstr[2] "%d hodin"
 
 #: src/notifications.js:119
 #, javascript-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d minuta"
+msgstr[1] "%d minuty"
+msgstr[2] "%d minut"
 
 #: src/notifications.js:122
 #, javascript-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d sekunda"
+msgstr[1] "%d sekundy"
+msgstr[2] "%d sekund"
 
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/notifications.js:132
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s remaining"
 msgstr "Zbývá %s"
 
@@ -106,15 +105,15 @@ msgstr "Pomodoro"
 
 #: src/notifications.js:260
 msgid "Take a break"
-msgstr "Dejte si pauzu"
+msgstr "Dejte si přestávku"
 
 #: src/notifications.js:262
 msgid "Take a short break"
-msgstr "Udělejte si krátkou přestávku"
+msgstr "Dejte si krátkou přestávku"
 
 #: src/notifications.js:264
 msgid "Take a long break"
-msgstr "Dejte si dlouhou pauzu"
+msgstr "Dejte si dlouhou přestávku"
 
 #: src/notifications.js:272
 msgid "Pomodoro is about to end"
@@ -125,12 +124,10 @@ msgid "Break is about to end"
 msgstr "Přestávka se blíží ke konci"
 
 #: src/notifications.js:282 src/notifications.js:294
-#, fuzzy
 msgid "Break is over!"
 msgstr "Přestávka skončila!"
 
 #: src/notifications.js:284 src/notifications.js:292
-#, fuzzy
 msgid "Pomodoro is over!"
 msgstr "Pomodoro skončilo!"
 
@@ -139,45 +136,38 @@ msgid "Get ready…"
 msgstr "Připravit se…"
 
 #: src/notifications.js:318
-#, fuzzy
 msgid "Confirm the start of a Pomodoro…"
 msgstr "Potvrdit začátek pomodora…"
 
 #: src/notifications.js:320
-#, fuzzy
 msgid "Confirm the start of a break…"
 msgstr "Potvrdit začátek přestávky…"
 
 #: src/notifications.js:322
-#, fuzzy
 msgid "Confirm the start of a short break…"
 msgstr "Potvrdit začátek krátké přestávky…"
 
 #: src/notifications.js:324
-#, fuzzy
 msgid "Confirm the start of a long break…"
 msgstr "Potvrdit začátek dlouhé přestávky…"
 
 #: src/notifications.js:367
-#, fuzzy
 msgid "+1 minute"
 msgstr "+1 minuta"
 
 #: src/notifications.js:368
 msgid "Start Pomodoro"
-msgstr "Začít pomodoro"
+msgstr "Spustit pomodoro"
 
 #: src/notifications.js:369
-#, fuzzy
 msgid "Take a Break"
-msgstr "Dejte si pauzu"
+msgstr "Dejte si přestávku"
 
 #: src/notifications.js:370
 msgid "Skip Break"
 msgstr "Přeskočit přestávku"
 
 #: src/notifications.js:427
-#, fuzzy
 msgid "Something went wrong"
 msgstr "Něco se pokazilo"
 
@@ -199,19 +189,19 @@ msgstr ""
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ikona v systémové liště"
 
 #: src/prefs.js:25
 msgid "Icon"
-msgstr ""
+msgstr "Ikona"
 
 #: src/prefs.js:31
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: src/prefs.js:38
 msgid "Display As"
-msgstr ""
+msgstr "Zobrazit jako"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
@@ -219,7 +209,7 @@ msgstr ""
 
 #: src/prefs.js:57
 msgid "Blur Effect"
-msgstr ""
+msgstr "Efekt rozostření"
 
 #: src/prefs.js:58
 msgid "Helps to acknowledge the break"
@@ -227,7 +217,7 @@ msgstr ""
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Gesto pro zavření"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
@@ -239,18 +229,17 @@ msgstr ""
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Nerušit"
 
 #: src/prefs.js:87
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Skrýt nekritická upozornění při používání časovače"
 
 #: src/screenOverlay.js:1179
 msgid "It's time to take a break"
 msgstr "Je čas na přestávku"
 
 #: src/timer.js:44
-#, fuzzy
 msgid "Stopped"
 msgstr "Zastaveno"
 

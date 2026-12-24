@@ -1,18 +1,17 @@
 # Finnish translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2020 focus-timer contributors
+# Copyright (c) 2020 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Tuomas Jaakola <tuomas.jaakola@iki.fi>, 2020.
-# Automatic translation add-on <noreply-addon-autotranslate@weblate.org>, 2026.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-12-13 16:51+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-"
-"autotranslate@weblate.org>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/focus-timer/"
 "gnome-shell-extension-focus-timer/fi/>\n"
 "Language: fi\n"
@@ -29,7 +28,7 @@ msgstr "Valmis!"
 #: src/indicator.js:361 src/screenShield.js:180
 #, javascript-format
 msgid "%d of %d"
-msgstr ""
+msgstr "%d / %d"
 
 #: src/indicator.js:458 src/prefs.js:51
 msgid "Screen Overlay"
@@ -50,12 +49,12 @@ msgstr "Lopeta"
 #: src/indicator.js:669
 #, javascript-format
 msgid "%dh"
-msgstr ""
+msgstr "%d t"
 
 #: src/indicator.js:673
 #, javascript-format
 msgid "%dm"
-msgstr ""
+msgstr "%d min"
 
 #: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
 #, javascript-format
@@ -74,22 +73,22 @@ msgstr ""
 #, javascript-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d tunti"
+msgstr[1] "%d tuntia"
 
 #: src/notifications.js:119
 #, javascript-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d minuutti"
+msgstr[1] "%d minuuttia"
 
 #: src/notifications.js:122
 #, javascript-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d sekunti"
+msgstr[1] "%d sekuntia"
 
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/notifications.js:132
@@ -155,7 +154,7 @@ msgstr "+1 minuutti"
 
 #: src/notifications.js:368
 msgid "Start Pomodoro"
-msgstr "Käynnistä Pomodoro"
+msgstr "Käynnistä pomodoro"
 
 #: src/notifications.js:369
 msgid "Take a Break"
@@ -187,7 +186,7 @@ msgstr ""
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "Ilmaisinalueen kuvake"
 
 #: src/prefs.js:25
 msgid "Icon"

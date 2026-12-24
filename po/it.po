@@ -185,7 +185,7 @@ msgstr "Installa da Flathub"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "Icona nell'area di notifica"
 
 #: src/prefs.js:25
 msgid "Icon"

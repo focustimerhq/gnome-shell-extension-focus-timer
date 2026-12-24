@@ -1,0 +1,257 @@
+# Portuguese translation for focus-timer
+# Copyright (c) 2026 focus-timer contributors
+# This file is distributed under the same license as the focus-timer package.
+#
+# Based on Brazilian Portuguese translation. Original authors:
+# Alê Borba <ale.alvesborba@gmail.com>, 2013.
+# Matheus Cansian <dev@drpexe.com>, 2014.
+# Ronaldo Costa <ronaldocosta@oceanica.ufrj.br>, 2022.
+#
+# Authors:
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 22:15+0100\n"
+"PO-Revision-Date: 2026-12-10 11:54+0100\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
+"Language-Team: Portuguese <https://hosted.weblate.org/projects/focus-timer/"
+"gnome-shell-extension-focus-timer/pt/>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/indicator.js:359 src/screenShield.js:178
+msgid "Finished!"
+msgstr "Terminado!"
+
+#: src/indicator.js:361 src/screenShield.js:180
+#, javascript-format
+msgid "%d of %d"
+msgstr "%d de %d"
+
+#: src/indicator.js:458 src/prefs.js:51
+msgid "Screen Overlay"
+msgstr "Sobreposição de ecrã"
+
+#: src/indicator.js:460
+msgid "Preferences"
+msgstr "Preferências"
+
+#: src/indicator.js:461
+msgid "Stats"
+msgstr "Estatísticas"
+
+#: src/indicator.js:463
+msgid "Quit"
+msgstr "Sair"
+
+#: src/indicator.js:669
+#, javascript-format
+msgid "%dh"
+msgstr "%dh"
+
+#: src/indicator.js:673
+#, javascript-format
+msgid "%dm"
+msgstr "%dm"
+
+#: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
+#, javascript-format
+msgid "%ds"
+msgstr ""
+
+#: src/indicator.js:1131 src/notifications.js:54
+msgid "Focus Timer"
+msgstr "Temporizador de foco"
+
+#: src/notifications.js:74
+msgid "Focus Timer Extension"
+msgstr ""
+
+#: src/notifications.js:116
+#, javascript-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d hora"
+msgstr[1] "%d horas"
+
+#: src/notifications.js:119
+#, javascript-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minuto"
+msgstr[1] "%d minutos"
+
+#: src/notifications.js:122
+#, javascript-format
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d segundo"
+msgstr[1] "%d segundos"
+
+#. translators: time remaining eg. "3 minutes 50 seconds remaining"
+#: src/notifications.js:132
+#, javascript-format
+msgid "%s remaining"
+msgstr "Tempo restante: %s"
+
+#: src/notifications.js:258 src/timer.js:47
+msgid "Pomodoro"
+msgstr "Pomodoro"
+
+#: src/notifications.js:260
+msgid "Take a break"
+msgstr "Faça uma pausa"
+
+#: src/notifications.js:262
+msgid "Take a short break"
+msgstr "Faça uma pausa curta"
+
+#: src/notifications.js:264
+msgid "Take a long break"
+msgstr "Faça uma pausa longa"
+
+#: src/notifications.js:272
+msgid "Pomodoro is about to end"
+msgstr "O pomodoro está prestes a terminar"
+
+#: src/notifications.js:274
+msgid "Break is about to end"
+msgstr "A pausa está prestes a terminar"
+
+#: src/notifications.js:282 src/notifications.js:294
+msgid "Break is over!"
+msgstr "A pausa terminou!"
+
+#: src/notifications.js:284 src/notifications.js:292
+msgid "Pomodoro is over!"
+msgstr "O pomodoro terminou!"
+
+#: src/notifications.js:313
+msgid "Get ready…"
+msgstr "Prepare-se…"
+
+#: src/notifications.js:318
+msgid "Confirm the start of a Pomodoro…"
+msgstr "Confirme o início de um pomodoro…"
+
+#: src/notifications.js:320
+msgid "Confirm the start of a break…"
+msgstr "Confirme o início de uma pausa…"
+
+#: src/notifications.js:322
+msgid "Confirm the start of a short break…"
+msgstr "Confirme o início de uma pausa curta…"
+
+#: src/notifications.js:324
+msgid "Confirm the start of a long break…"
+msgstr "Confirme o início de uma pausa longa…"
+
+#: src/notifications.js:367
+msgid "+1 minute"
+msgstr "+1 minuto"
+
+#: src/notifications.js:368
+msgid "Start Pomodoro"
+msgstr "Iniciar pomodoro"
+
+#: src/notifications.js:369
+msgid "Take a Break"
+msgstr "Faça uma pausa"
+
+#: src/notifications.js:370
+msgid "Skip Break"
+msgstr "Saltar pausa"
+
+#: src/notifications.js:427
+msgid "Something went wrong"
+msgstr "Algo correu mal"
+
+#: src/notifications.js:433
+msgid "Report issue"
+msgstr ""
+
+#: src/notifications.js:453
+msgid "Focus Timer Not Found"
+msgstr ""
+
+#: src/notifications.js:454
+msgid "Install Focus Timer app to start using the extension."
+msgstr ""
+
+#: src/notifications.js:459
+msgid "Install from Flathub"
+msgstr ""
+
+#: src/prefs.js:12
+msgid "Indicator"
+msgstr ""
+
+#: src/prefs.js:25
+msgid "Icon"
+msgstr "Ícone"
+
+#: src/prefs.js:31
+msgid "Text"
+msgstr "Texto"
+
+#: src/prefs.js:38
+msgid "Display As"
+msgstr "Mostrar como"
+
+#: src/prefs.js:39
+msgid "Choose how the timer appears in the status bar"
+msgstr ""
+
+#: src/prefs.js:57
+msgid "Blur Effect"
+msgstr "Efeito de desfocagem"
+
+#: src/prefs.js:58
+msgid "Helps to acknowledge the break"
+msgstr ""
+
+#: src/prefs.js:66
+msgid "Dismiss Gesture"
+msgstr "Gesto para dispensar"
+
+#: src/prefs.js:67
+msgid "Flick the mouse or press any key to dismiss"
+msgstr ""
+
+#: src/prefs.js:80
+msgid "Distractions"
+msgstr ""
+
+#: src/prefs.js:86
+msgid "Do Not Disturb"
+msgstr "Não incomodar"
+
+#: src/prefs.js:87
+msgid "Hide non-critical notifications while using the timer"
+msgstr ""
+"Ocultar notificações não críticas enquanto o temporizador estiver em uso"
+
+#: src/screenOverlay.js:1179
+msgid "It's time to take a break"
+msgstr "Está na hora de fazer uma pausa"
+
+#: src/timer.js:44
+msgid "Stopped"
+msgstr "Parado"
+
+#: src/timer.js:50
+msgid "Short Break"
+msgstr "Pausa curta"
+
+#: src/timer.js:53
+msgid "Long Break"
+msgstr "Pausa longa"
+
+#: src/timer.js:56
+msgid "Break"
+msgstr "Pausa"

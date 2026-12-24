@@ -50,12 +50,12 @@ msgstr "வெளியேறு"
 #: src/indicator.js:669
 #, javascript-format
 msgid "%dh"
-msgstr ""
+msgstr "%d ம"
 
 #: src/indicator.js:673
 #, javascript-format
 msgid "%dm"
-msgstr ""
+msgstr "%d நி"
 
 #: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
 #, javascript-format
@@ -74,8 +74,8 @@ msgstr ""
 #, javascript-format
 msgid "%d hour"
 msgid_plural "%d hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d மணிநேரம்"
+msgstr[1] "%d மணிநேரங்கள்"
 
 #: src/notifications.js:119
 #, javascript-format
@@ -88,8 +88,8 @@ msgstr[1] ""
 #, javascript-format
 msgid "%d second"
 msgid_plural "%d seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d வினாடி"
+msgstr[1] "%d வினாடிகள்"
 
 #. translators: time remaining eg. "3 minutes 50 seconds remaining"
 #: src/notifications.js:132

@@ -1,12 +1,11 @@
 # Chinese (simplified) translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2020 focus-timer contributors
+# Copyright (c) 2020 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Meng Zhuo <mengzhuo1203@gmail.com>, 2012.
 # Bo Li (bocai991), 2026.
 # Kamil Prusko <kamilprusko@gmail.com>, 2026.
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-shell-extension-focus-timer 6\n"
@@ -37,7 +36,7 @@ msgstr "全屏休息提醒"
 
 #: src/indicator.js:460
 msgid "Preferences"
-msgstr "首选项"
+msgstr "设置"
 
 #: src/indicator.js:461
 msgid "Stats"
@@ -96,7 +95,7 @@ msgstr "剩余 %s"
 
 #: src/notifications.js:258 src/timer.js:47
 msgid "Pomodoro"
-msgstr "番茄计时器"
+msgstr "番茄钟"
 
 #: src/notifications.js:260
 msgid "Take a break"
@@ -104,11 +103,11 @@ msgstr "休息一下吧"
 
 #: src/notifications.js:262
 msgid "Take a short break"
-msgstr "休息一下"
+msgstr "开始短休息"
 
 #: src/notifications.js:264
 msgid "Take a long break"
-msgstr "休息很久"
+msgstr "开始长休息"
 
 #: src/notifications.js:272
 msgid "Pomodoro is about to end"
@@ -152,11 +151,11 @@ msgstr "+1 分钟"
 
 #: src/notifications.js:368
 msgid "Start Pomodoro"
-msgstr "启动番茄计时器"
+msgstr "开始番茄钟"
 
 #: src/notifications.js:369
 msgid "Take a Break"
-msgstr "休息一下吧"
+msgstr "休息一下"
 
 #: src/notifications.js:370
 msgid "Skip Break"
@@ -184,7 +183,7 @@ msgstr "从 Flathub 安装"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "托盘图标"
 
 #: src/prefs.js:25
 msgid "Icon"
