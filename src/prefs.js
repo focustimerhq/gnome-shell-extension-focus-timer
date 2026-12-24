@@ -9,7 +9,7 @@ const IndicatorPreferencesGroup = GObject.registerClass(
 class IndicatorPreferencesGroup extends Adw.PreferencesGroup {
     _init(settings) {
         super._init({
-            title: _('Indicator'),
+            title: _('Tray Icon'),
         });
 
         this._settings = settings;
