@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 19:06+0100\n"
+"POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-12-05 11:51+0000\n"
 "Last-Translator: Milo Ivir <milotype@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/focus-timer/"
@@ -191,8 +191,8 @@ msgid "Install from Flathub"
 msgstr "Instaliraj s Flathuba"
 
 #: src/prefs.js:12
-msgid "Indicator"
-msgstr "Indikator"
+msgid "Tray Icon"
+msgstr ""
 
 #: src/prefs.js:25
 msgid "Icon"
@@ -257,6 +257,9 @@ msgstr "Duga pauza"
 #: src/timer.js:56
 msgid "Break"
 msgstr "Pauza"
+
+#~ msgid "Indicator"
+#~ msgstr "Indikator"
 
 #, fuzzy
 #~ msgid "Time management utility"

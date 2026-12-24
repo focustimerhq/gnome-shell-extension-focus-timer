@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 19:06+0100\n"
+"POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-12-13 16:51+0000\n"
 "Last-Translator: Automatic translation add-on <noreply-addon-"
 "autotranslate@weblate.org>\n"
@@ -186,7 +186,7 @@ msgid "Install from Flathub"
 msgstr ""
 
 #: src/prefs.js:12
-msgid "Indicator"
+msgid "Tray Icon"
 msgstr ""
 
 #: src/prefs.js:25
