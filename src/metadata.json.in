@@ -14,6 +14,7 @@
   ],
   "settings-schema": "org.gnome.shell.extensions.focus-timer",
   "gettext-domain": "@GETTEXT_PACKAGE@",
+  "version-name": "@PACKAGE_VERSION@",
   "url": "@PACKAGE_URL@",
   "donations": {
     "github": "kamilprusko",
