@@ -213,7 +213,6 @@ msgstr "Efeito de desfoque"
 
 #: src/prefs.js:58
 # Review: "acknowledge" read as noticing that the break has started, not confirming it.
-#, fuzzy
 msgid "Helps to acknowledge the break"
 msgstr "Ajuda a perceber a pausa"
 

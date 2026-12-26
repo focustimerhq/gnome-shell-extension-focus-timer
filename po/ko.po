@@ -218,7 +218,6 @@ msgstr "마우스를 빠르게 움직이거나 아무 키나 눌러 닫기"
 
 #: src/prefs.js:80
 # Review: The only earlier use of "방해 요소" is an obsolete entry for "Interruptions"; check it suits this settings group.
-#, fuzzy
 msgid "Distractions"
 msgstr "방해 요소"
 

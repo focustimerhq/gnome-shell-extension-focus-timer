@@ -58,7 +58,7 @@ msgstr "%dm"
 #: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
 #, javascript-format
 msgid "%ds"
-msgstr ""
+msgstr "%ds"
 
 #: src/indicator.js:1131 src/notifications.js:54
 msgid "Focus Timer"
@@ -66,7 +66,7 @@ msgstr "Focus Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
-msgstr ""
+msgstr "Focus Timer-utvidelse"
 
 #: src/notifications.js:116
 #, javascript-format
@@ -173,15 +173,15 @@ msgstr "Rapporter et problem"
 
 #: src/notifications.js:453
 msgid "Focus Timer Not Found"
-msgstr ""
+msgstr "Fant ikke Focus Timer"
 
 #: src/notifications.js:454
 msgid "Install Focus Timer app to start using the extension."
-msgstr ""
+msgstr "Installer Focus Timer-appen for å ta i bruk utvidelsen."
 
 #: src/notifications.js:459
 msgid "Install from Flathub"
-msgstr ""
+msgstr "Installer fra Flathub"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
@@ -201,15 +201,16 @@ msgstr "Vis som"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
-msgstr ""
+msgstr "Velg hvordan tidtakeren vises på statuslinjen"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
 msgstr "Uskarphetseffekt"
 
 #: src/prefs.js:58
+# Review: Unsure whether "acknowledge" means noticing the break or accepting it.
 msgid "Helps to acknowledge the break"
-msgstr ""
+msgstr "Gjør det lettere å legge merke til pausen"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
@@ -217,11 +218,11 @@ msgstr "Lukkegest"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
-msgstr ""
+msgstr "Beveg musen raskt eller trykk en tast for å lukke"
 
 #: src/prefs.js:80
 msgid "Distractions"
-msgstr ""
+msgstr "Distraksjoner"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"

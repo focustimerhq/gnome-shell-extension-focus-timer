@@ -215,7 +215,6 @@ msgstr "Effet de flou"
 
 #: src/prefs.js:58
 # Review: "acknowledge" read as noticing the break, not confirming it.
-#, fuzzy
 msgid "Helps to acknowledge the break"
 msgstr "Aide à prendre conscience de la pause"
 

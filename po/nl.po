@@ -210,7 +210,6 @@ msgstr "Vervagingseffect"
 
 #: src/prefs.js:58
 # Review: "Acknowledge" is read as "notice"; it could also mean consciously accepting the break.
-#, fuzzy
 msgid "Helps to acknowledge the break"
 msgstr "Helpt om de pauze op te merken"
 

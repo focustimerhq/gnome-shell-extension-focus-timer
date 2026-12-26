@@ -205,7 +205,6 @@ msgstr "ぼかし効果"
 
 #: src/prefs.js:58
 # Review: "acknowledge" is taken to mean noticing that a break has started, not confirming it with an action.
-#, fuzzy
 msgid "Helps to acknowledge the break"
 msgstr "休憩を意識しやすくします"
 
@@ -219,7 +218,6 @@ msgstr "マウスをすばやく動かすか、いずれかのキーを押すと
 
 #: src/prefs.js:80
 # Review: New term. It is kept distinct from "interruption", which means the user stepping away.
-#, fuzzy
 msgid "Distractions"
 msgstr "集中の妨げ"
 

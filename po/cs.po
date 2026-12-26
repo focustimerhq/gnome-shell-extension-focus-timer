@@ -213,7 +213,6 @@ msgstr "Efekt rozostření"
 
 #: src/prefs.js:58
 # Review: "Acknowledge" may mean "notice" or "accept"; this subtitle describes the blur effect.
-#, fuzzy
 msgid "Helps to acknowledge the break"
 msgstr "Pomáhá vzít přestávku na vědomí"
 

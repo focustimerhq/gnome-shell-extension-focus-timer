@@ -211,7 +211,6 @@ msgstr "Efecto de desenfoque"
 
 #: src/prefs.js:58
 # Review: "acknowledge" read as "notice the break has started", not "accept it".
-#, fuzzy
 msgid "Helps to acknowledge the break"
 msgstr "Ayuda a percatarse del descanso"
 

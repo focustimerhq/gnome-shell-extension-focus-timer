@@ -215,9 +215,8 @@ msgstr "Efeito de desfocagem"
 
 #: src/prefs.js:58
 # Review: "acknowledge" read as "notice"; confirm the intent of the blur effect.
-#, fuzzy
 msgid "Helps to acknowledge the break"
-msgstr "Ajuda a dar conta da pausa"
+msgstr "Ajuda a reconhecer a pausa"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
