@@ -1,7 +1,7 @@
 project(
   'gnome-shell-extension-focus-timer',
   'c',
-  version: '7',
+  version: '8',
   meson_version: '>=0.59.0',
 )
 
