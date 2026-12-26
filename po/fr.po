@@ -69,7 +69,7 @@ msgstr "Focus Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
-msgstr ""
+msgstr "Extension Focus Timer"
 
 #: src/notifications.js:116
 #, javascript-format
@@ -176,15 +176,17 @@ msgstr "Signaler un problème"
 
 #: src/notifications.js:453
 msgid "Focus Timer Not Found"
-msgstr ""
+msgstr "Focus Timer introuvable"
 
 #: src/notifications.js:454
 msgid "Install Focus Timer app to start using the extension."
 msgstr ""
+"Installez l'application Focus Timer pour commencer à utiliser "
+"l'extension."
 
 #: src/notifications.js:459
 msgid "Install from Flathub"
-msgstr ""
+msgstr "Installer depuis Flathub"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
@@ -205,14 +207,17 @@ msgstr "Afficher en tant que"
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
 msgstr ""
+"Choisir l'apparence du minuteur dans la barre d'état"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
 msgstr "Effet de flou"
 
 #: src/prefs.js:58
+# Review: "acknowledge" read as noticing the break, not confirming it.
+#, fuzzy
 msgid "Helps to acknowledge the break"
-msgstr ""
+msgstr "Aide à prendre conscience de la pause"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
@@ -221,10 +226,12 @@ msgstr "Geste de fermeture"
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
 msgstr ""
+"Déplacer vivement la souris ou appuyer sur n'importe quelle touche pour "
+"fermer"
 
 #: src/prefs.js:80
 msgid "Distractions"
-msgstr ""
+msgstr "Distractions"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"

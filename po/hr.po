@@ -1,5 +1,5 @@
 # Croatian translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2012 focus-timer contributors
+# Copyright (c) 2012 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
@@ -7,7 +7,7 @@
 # Milo Ivir <milotype@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-12-05 11:51+0000\n"

@@ -57,7 +57,7 @@ msgstr "%d分"
 #: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
 #, javascript-format
 msgid "%ds"
-msgstr ""
+msgstr "%d秒"
 
 #: src/indicator.js:1131 src/notifications.js:54
 msgid "Focus Timer"
@@ -65,7 +65,7 @@ msgstr "Focus Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
-msgstr ""
+msgstr "Focus Timer 拡張機能"
 
 #: src/notifications.js:116
 #, javascript-format
@@ -165,23 +165,23 @@ msgstr "問題が発生しました"
 
 #: src/notifications.js:433
 msgid "Report issue"
-msgstr ""
+msgstr "問題を報告"
 
 #: src/notifications.js:453
 msgid "Focus Timer Not Found"
-msgstr ""
+msgstr "Focus Timer が見つかりません"
 
 #: src/notifications.js:454
 msgid "Install Focus Timer app to start using the extension."
-msgstr ""
+msgstr "拡張機能を使うには、Focus Timer アプリをインストールしてください。"
 
 #: src/notifications.js:459
 msgid "Install from Flathub"
-msgstr ""
+msgstr "Flathub からインストール"
 
 #: src/prefs.js:12
 msgid "Indicator"
-msgstr ""
+msgstr "インジケーター"
 
 #: src/prefs.js:25
 msgid "Icon"
@@ -197,15 +197,17 @@ msgstr "表示形式"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
-msgstr ""
+msgstr "ステータスバーでのタイマーの表示方法を選択します"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
 msgstr "ぼかし効果"
 
 #: src/prefs.js:58
+# Review: "acknowledge" is taken to mean noticing that a break has started, not confirming it with an action.
+#, fuzzy
 msgid "Helps to acknowledge the break"
-msgstr ""
+msgstr "休憩を意識しやすくします"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
@@ -213,11 +215,13 @@ msgstr "閉じるジェスチャー"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
-msgstr ""
+msgstr "マウスをすばやく動かすか、いずれかのキーを押すと閉じます"
 
 #: src/prefs.js:80
+# Review: New term. It is kept distinct from "interruption", which means the user stepping away.
+#, fuzzy
 msgid "Distractions"
-msgstr ""
+msgstr "集中の妨げ"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"

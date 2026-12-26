@@ -1,12 +1,12 @@
 # Kazakh translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2017 focus-timer contributors
+# Copyright (c) 2017 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2017, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-12-13 16:51+0000\n"

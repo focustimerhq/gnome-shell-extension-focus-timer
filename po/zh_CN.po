@@ -8,7 +8,7 @@
 # Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 6\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-11-27 19:16+0100\n"

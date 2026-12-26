@@ -58,7 +58,7 @@ msgstr "%d분"
 #: src/indicator.js:675 src/indicator.js:677 src/indicator.js:679
 #, javascript-format
 msgid "%ds"
-msgstr ""
+msgstr "%d초"
 
 #: src/indicator.js:1131 src/notifications.js:54
 msgid "Focus Timer"
@@ -66,7 +66,7 @@ msgstr "Focus Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
-msgstr ""
+msgstr "Focus Timer 확장"
 
 #: src/notifications.js:116
 #, javascript-format
@@ -170,15 +170,15 @@ msgstr "문제 보고"
 
 #: src/notifications.js:453
 msgid "Focus Timer Not Found"
-msgstr ""
+msgstr "Focus Timer를 찾을 수 없습니다"
 
 #: src/notifications.js:454
 msgid "Install Focus Timer app to start using the extension."
-msgstr ""
+msgstr "확장을 사용하려면 Focus Timer 앱을 설치하세요."
 
 #: src/notifications.js:459
 msgid "Install from Flathub"
-msgstr ""
+msgstr "Flathub에서 설치"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
@@ -198,7 +198,7 @@ msgstr "표시 형태"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
-msgstr ""
+msgstr "상단 바에 타이머를 표시할 방식 선택"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
@@ -206,7 +206,7 @@ msgstr "흐림 효과"
 
 #: src/prefs.js:58
 msgid "Helps to acknowledge the break"
-msgstr ""
+msgstr "휴식 시간임을 알아차리는 데 도움"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
@@ -214,11 +214,13 @@ msgstr "닫기 제스처"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
-msgstr ""
+msgstr "마우스를 빠르게 움직이거나 아무 키나 눌러 닫기"
 
 #: src/prefs.js:80
+# Review: The only earlier use of "방해 요소" is an obsolete entry for "Interruptions"; check it suits this settings group.
+#, fuzzy
 msgid "Distractions"
-msgstr ""
+msgstr "방해 요소"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"

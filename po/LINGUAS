@@ -1,14 +1,13 @@
-ca
 cs
 de
-el
+en_GB
 es
 fi
 fr
-he
 hr
 id
 it
+ja
 ka
 kk
 ko
@@ -16,13 +15,16 @@ lt
 nb
 nl
 pl
+pt
 pt_BR
 ru
 sv
-te
 zh_CN
-ta
-eo
-en_GB
-ja
-pt
+
+# Disabled translations due to coverage below 60%
+# ca
+# el
+# eo
+# he
+# ta
+# te

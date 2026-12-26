@@ -1,19 +1,18 @@
 # Indonesian translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2017 Free Software Foundation, Inc.
+# Copyright (c) 2017 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Ali <admin@situsali.com>, 2017.
 # Andika Triwidada <andika@gmail.com>, 2020, 2025.
-# Automatic translation add-on <noreply-addon-autotranslate@weblate.org>, 2026.
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-12-13 16:51+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-"
-"autotranslate@weblate.org>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/focus-timer/"
 "gnome-shell-extension-focus-timer/id/>\n"
 "Language: id\n"
@@ -69,7 +68,7 @@ msgstr "Focus Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
-msgstr ""
+msgstr "Ekstensi Focus Timer"
 
 #: src/notifications.js:116
 #, javascript-format
@@ -173,15 +172,15 @@ msgstr "Laporkan isu"
 
 #: src/notifications.js:453
 msgid "Focus Timer Not Found"
-msgstr ""
+msgstr "Focus Timer Tidak Ditemukan"
 
 #: src/notifications.js:454
 msgid "Install Focus Timer app to start using the extension."
-msgstr ""
+msgstr "Pasang aplikasi Focus Timer untuk mulai menggunakan ekstensi."
 
 #: src/notifications.js:459
 msgid "Install from Flathub"
-msgstr ""
+msgstr "Pasang dari Flathub"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
@@ -201,15 +200,17 @@ msgstr "Tampilkan Sebagai"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
-msgstr ""
+msgstr "Pilih tampilan timer di bilah status"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
 msgstr "Efek Buram"
 
 #: src/prefs.js:58
+# Review: "acknowledge" is read as "notice that the break has started", not "confirm the break".
+#, fuzzy
 msgid "Helps to acknowledge the break"
-msgstr ""
+msgstr "Membantu menyadari waktu rehat"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
@@ -217,11 +218,11 @@ msgstr "Gestur Penutup"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
-msgstr ""
+msgstr "Sentakkan tetikus atau tekan sembarang tombol untuk menutup"
 
 #: src/prefs.js:80
 msgid "Distractions"
-msgstr ""
+msgstr "Gangguan"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"

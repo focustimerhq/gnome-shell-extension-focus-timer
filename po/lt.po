@@ -1,17 +1,17 @@
 # Lithuanian translation for gnome-shell-extension-focus-timer
-# Copyright (c) 2016 Free Software Foundation, Inc.
+# Copyright (c) 2016 - 2026 focus-timer contributors
 # This file is distributed under the same license as the focus-timer package.
 #
 # Authors:
 # Paulius Šukys <paul.sukys@gmail.com>, 2016.
-#
+# Kamil Prusko <kamilprusko@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-shell-extension-focus-timer 1\n"
+"Project-Id-Version: gnome-shell-extension-focus-timer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 13:21+0100\n"
 "PO-Revision-Date: 2026-02-02 18:07+0200\n"
-"Last-Translator: Paulius Šukys <paul.sukys@gmail.com>\n"
+"Last-Translator: Kamil Prusko <kamilprusko@gmail.com>\n"
 "Language-Team: Lithuanian\n"
 "Language: lt\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +28,7 @@ msgstr "Baigta!"
 #: src/indicator.js:361 src/screenShield.js:180
 #, javascript-format
 msgid "%d of %d"
-msgstr ""
+msgstr "%d iš %d"
 
 #: src/indicator.js:458 src/prefs.js:51
 msgid "Screen Overlay"
@@ -63,11 +63,11 @@ msgstr "%d sek."
 
 #: src/indicator.js:1131 src/notifications.js:54
 msgid "Focus Timer"
-msgstr ""
+msgstr "Focus Timer"
 
 #: src/notifications.js:74
 msgid "Focus Timer Extension"
-msgstr ""
+msgstr "Focus Timer plėtinys"
 
 #: src/notifications.js:116
 #, javascript-format
@@ -177,63 +177,63 @@ msgstr "Pranešti problemą"
 
 #: src/notifications.js:453
 msgid "Focus Timer Not Found"
-msgstr ""
+msgstr "Programa Focus Timer nerasta"
 
 #: src/notifications.js:454
 msgid "Install Focus Timer app to start using the extension."
-msgstr ""
+msgstr "Norėdami naudotis plėtiniu, įdiekite programą Focus Timer."
 
 #: src/notifications.js:459
 msgid "Install from Flathub"
-msgstr ""
+msgstr "Įdiegti iš Flathub"
 
 #: src/prefs.js:12
 msgid "Tray Icon"
-msgstr ""
+msgstr "Dėklo piktograma"
 
 #: src/prefs.js:25
 msgid "Icon"
-msgstr ""
+msgstr "Piktograma"
 
 #: src/prefs.js:31
 msgid "Text"
-msgstr ""
+msgstr "Tekstas"
 
 #: src/prefs.js:38
 msgid "Display As"
-msgstr ""
+msgstr "Rodyti kaip"
 
 #: src/prefs.js:39
 msgid "Choose how the timer appears in the status bar"
-msgstr ""
+msgstr "Pasirinkite, kaip laikmatis rodomas būsenos juostoje"
 
 #: src/prefs.js:57
 msgid "Blur Effect"
-msgstr ""
+msgstr "Suliejimo efektas"
 
 #: src/prefs.js:58
 msgid "Helps to acknowledge the break"
-msgstr ""
+msgstr "Padeda pastebėti pertrauką"
 
 #: src/prefs.js:66
 msgid "Dismiss Gesture"
-msgstr ""
+msgstr "Išjungimo gestas"
 
 #: src/prefs.js:67
 msgid "Flick the mouse or press any key to dismiss"
-msgstr ""
+msgstr "Norėdami išjungti, staigiai pajudinkite pelę arba paspauskite bet kurį klavišą"
 
 #: src/prefs.js:80
 msgid "Distractions"
-msgstr ""
+msgstr "Trukdžiai"
 
 #: src/prefs.js:86
 msgid "Do Not Disturb"
-msgstr ""
+msgstr "Netrukdyti"
 
 #: src/prefs.js:87
 msgid "Hide non-critical notifications while using the timer"
-msgstr ""
+msgstr "Slėpti nekritinius pranešimus, kol naudojamas laikmatis"
 
 #: src/screenOverlay.js:1179
 msgid "It's time to take a break"
